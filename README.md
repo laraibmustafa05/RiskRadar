@@ -1,7 +1,6 @@
 # RiskRadar
 
-A dependency vulnerability analysis and risk prioritization tool (CS-214 Data Structures project,
-BSCYS-F25-3A). It reads a project's dependency file, builds a dependency graph, finds every direct
+A dependency vulnerability analysis and risk prioritization tool. It reads a project's dependency file, builds a dependency graph, finds every direct
 and indirect package with BFS, checks each one against the OSV.dev vulnerability database, scores
 the risk, ranks the findings with merge sort and writes an interactive HTML report.
 
