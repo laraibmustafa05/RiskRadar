@@ -1,0 +1,10 @@
+# Sample Python service (old pins on purpose)
+requests==2.19.0
+flask==0.12
+django==2.2.0
+pyyaml==5.1
+jinja2==2.10
+urllib3==1.24.1
+pillow==8.0.0
+numpy==1.21.0
+click==8.1.7
